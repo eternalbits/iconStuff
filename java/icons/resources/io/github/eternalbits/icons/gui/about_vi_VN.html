@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Giới thiệu Chuyển đổi biểu tượng đĩa định dạng ICO và ICNS</title>
+<style>/* only a limited subset of CSS1: http://docs.oracle.com/javase/8/docs/api/javax/swing/text/html/CSS.html */
+body {
+ font-family: Verdana, Arial, sans-serif;
+ font-size: 11pt;
+ margin: 0 6px;
+}
+h4, div.p { /* margins don't collapse */
+ margin-bottom: 12px;
+ margin-top: 0;
+}
+div.m {
+ margin-bottom: 0;
+ margin-left: 28px;
+ margin-top: 4px;
+}
+ul {
+ margin-bottom: 0;
+}
+li {
+ margin-bottom: 4px;
+}
+a { /* isolated names have body */
+ text-decoration: none;
+}
+</style>
+</head>
+<body>
+
+
+<a name="top"><h3>Giới thiệu Chuyển đổi biểu tượng đĩa định dạng ICO và ICNS</h3></a>
+
+<table style="margin-bottom:8px"><tr>
+<td><img src="icons.png" width="64" height="64" style="margin-right:12px" alt=""/></td>
+<td style="vertical-align:top">Giúp dễ dàng xử lý khác biệt giữa các biểu tượng<br>
+<small>Phiên bản 1.8<br><br>
+Phát hành theo Giấy phép Apache 2.0
+</small></td>
+</tr></table>
+
+<div class="p">Để biết thêm thông tin, hãy xem các chủ đề sau:<ul>
+<li><a href="#whatis">Tổng quan về chương trình</a></li>
+<li><a href="#dialog">Hộp thoại Cài đặt</a></li>
+<li><a href="#note">Thông báo bản quyền</a></li>
+</ul></div>
+
+
+<hr/><a name="whatis"></a>
+<h4>Tổng quan về chương trình
+<a href="#top">▲</a></h4>
+
+
+<div class="p">"Icons" chủ yếu là phiên bản cho phép bạn chuyển đổi từ <a href="https://en.wikipedia.org/wiki/ICO_(file_format)">Microsoft Windows ICO</a> sang <a href="https://en.wikipedia.org/wiki/Apple_Icon_Image_format">Apple macOS ICNS</a> và ngược lại.
+</div>
+<div class="p" style="margin-bottom:0">Hiện tại, ứng dụng hoạt động bằng cách chuyển qua lại giữa các ảnh PNG, vì cả hai định dạng đều dùng được công cụ này: bitmap của Microsoft có trong ICO và cách nén của Apple có trong ICNS.
+</div>
+<table><tr>
+<td><img src="Chess.png" width="256" height="256" style="margin-right:12px" alt=""/></td><td>
+<p style="margin:3px"><select><option>ICO</option><option>ic08</option><option selected>ic13</option><option>PNG</option></select></p>
+<p style="margin:3px"><select><option>256</option><option>128</option><option>32</option><option>16</option></select></p>
+<p style="margin:3px"><select><option>PNG</option><option>32-bit</option></select></p>
+</td></tr></table>
+<div class="p">Nhấp chuột phải vào ảnh sẽ hiện hộp sau:
+<div class="m"><code>Hoàn tác</code> - Hoàn tác các thay đổi vừa nhập
+</div>
+<div class="m"><code>Làm lại</code> - Làm lại các thay đổi vừa nhập
+</div>
+<div class="m"><code>Sao chép</code> - Ảnh đang chọn sẽ được sao chép
+</div>
+<div class="m"><code>Dán</code> - Ảnh đã sao chép sẽ được thêm vào
+</div>
+<div class="m"><code>Xóa</code> - Ảnh đang chọn sẽ bị xóa
+</div>
+<div class="m"><code>Làm mới</code> - Toàn bộ tệp sẽ được đọc lại
+</div>
+<div class="m"><code>Đóng</code> - Toàn bộ tệp sẽ được đóng lại
+</div></div>
+
+
+<hr/><a name="dialog"></a>
+<h4>Hộp thoại Cài đặt
+<a href="#top">▲</a></h4>
+
+
+<div class="p"><input type="checkbox">Sử dụng một trong hai phương thức trong hộp thoại mở tệp
+<div class="m">Hộp thoại mở tệp có hai cách, tương ứng với cách mở chuẩn của hệ thống và cách của Java. Trên Windows, không dùng được cách chuẩn khi các màn hình có độ phân giải khác nhau.
+</div></div>
+<div class="p"><input type="checkbox">Hiển thị cảnh báo khi sử dụng "Lưu"
+<div class="m">Thông báo cho bạn khi bạn muốn thực hiện thao tác Lưu.
+</div></div>
+<div class="p"><input type="checkbox">Bỏ chọn "Lưu" khi sử dụng "Lưu dưới dạng"
+<div class="m">Tệp gốc sẽ được đọc lại, giống như lần đầu.
+</div></div>
+<div class="p"><input type="checkbox">Sắp xếp biểu tượng theo thứ tự giảm dần
+<div class="m">Dùng màn hình này để sắp xếp các biểu tượng theo độ phân giải từ cao đến thấp.
+</div></div>
+<div class="p"><input type="checkbox">Cảnh báo khi lưu biểu tượng không chuẩn
+<div class="m">Định dạng ICNS không cho phép lưu một số độ phân giải. Khi không ghi được một độ phân giải, chương trình sẽ bỏ qua hoặc hiện cảnh báo cho người dùng.
+</div></div>
+<div class="p"><input type="checkbox">Chương trình chuyển đổi JPEG 2000 sang PNG
+<div class="m">Bạn thấy dấu chấm hỏi ở một bản xem trước? Đó là do bản xem trước dựa trên JPEG 2000, và tôi chỉ khắc phục được bằng một chương trình bên ngoài.
+</div></div>
+<div class="p"><input type="checkbox">Bỏ qua biểu tượng lớn hơn 256 điểm ảnh
+<div class="m">Với định dạng ICO, chương trình không lưu các biểu tượng lớn hơn 256 pixel.
+</div></div>
+<div class="p"><input type="checkbox">Bỏ qua các biểu tượng trùng lặp
+<div class="m">Với định dạng ICO, chương trình không ghi các độ phân giải trùng lặp.
+</div></div>
+
+
+<hr/><a name="note"></a>
+<h4>Thông báo bản quyền
+<a href="#top">▲</a></h4>
+
+
+<div class="p" style="margin-bottom:4px">Bản quyền © 2024-2026 Rui Baptista</div>
+<div class="p">Được cấp phép theo Giấy phép Apache, Phiên bản 2.0. Bạn có thể xem bản sao của Giấy phép <a href="https://www.apache.org/licenses/LICENSE-2.0">phát hành theo Giấy phép Apache 2.0</a>. Phần mềm phân phối theo Giấy phép này được cung cấp trên cơ sở "NGUYÊN TRẠNG", KHÔNG CÓ BẢO ĐẢM HAY ĐIỀU KIỆN DƯỚI BẤT KỲ HÌNH THỨC NÀO, dù rõ ràng hay ngụ ý.
+</div>
+
+<div class="p">Sản phẩm này bao gồm phần mềm <a href="https://commons.apache.org/proper/commons-cli/">Apache Commons CLI</a>, Bản quyền 2002-2024 The Apache Software Foundation.
+</div>
+
+
+</body>
+</html>
