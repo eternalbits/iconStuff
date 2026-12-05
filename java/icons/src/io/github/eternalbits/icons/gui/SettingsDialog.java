@@ -68,6 +68,7 @@ class SettingsDialog extends JDialog {
 			new Language("pt", "PT", "Português"), 
 			new Language("ru", "RU", "Русский"), 
 			new Language("tr", "TR", "Türkçe"), 
+			new Language("vi", "VN", "Tiếng Việt"), 
 			new Language("zh", "CN", "简体中文"), 
 		};
 	
